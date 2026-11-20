@@ -11,7 +11,7 @@ const Home = () => {
     return (
         <div>
             <Banner></Banner>
-            <StartsSection></StartsSection>
+            {/* <StartsSection></StartsSection> */}
           <div>
             <div className='py-7'>
                 <h1 className='text-4xl py-3 font-extrabold text-center'>Explore Courses By Category</h1>
