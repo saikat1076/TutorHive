@@ -14,19 +14,15 @@ const Banner = () => {
 
   const [typing, setTyping] = useState("");
 
-  useEffect(() => {
-    const timers = [];
+  
+useEffect(() => {
+  for (let i = 0; i < text.length; i++) {
+    setTimeout(() => {
+      setTyping(text.slice(0, i + 1));
+    }, i * 50);
+  }
+}, [text]);
 
-    for (let i = 0; i < text.length; i++) {
-      const timer = setTimeout(() => {
-        setTyping(text.slice(0, i + 1));
-      }, i * 50);
-
-      timers.push(timer);
-    }
-
-    return () => timers.forEach(clearTimeout);
-  }, []);
 
   return (
     <section className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 py-8 md:py-16 px-4 overflow-hidden">
@@ -51,10 +47,9 @@ const Banner = () => {
 
           <p className="text-gray-600 text-base md:text-lg mt-6 leading-8 min-h-24">
             {typing}
-            <span className="inline-block w-[2px] h-5 bg-blue-600 ml-1 animate-pulse" />
           </p>
 
-          <div className="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
+          <div className="flex flex-wrap justify-center md:justify-start gap-4 mt-2">
 
             <button className="flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-7 py-4 rounded-xl font-semibold shadow-lg shadow-blue-200 transition duration-300 hover:-translate-y-1">
               Get Started
@@ -95,7 +90,7 @@ const Banner = () => {
           className="relative flex justify-center items-center"
         >
 
-          <div className="absolute w-72 h-82 md:w-[450px] md:h-[450px] bg-blue-200 rounded-full blur-3xl opacity-40" />
+          <div className="absolute w-72 h-98 md:w-[450px] md:h-[450px] bg-blue-200 rounded-full blur-3xl opacity-40" />
 
           <motion.img
             src="https://irp.cdn-website.com/0e0c7c22/dms3rep/multi/opt/2-800f91ce-1920w.png"
