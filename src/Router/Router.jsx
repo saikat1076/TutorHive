@@ -13,6 +13,7 @@ import UpdateTutorial from '../Components/UpdateTutorial';
 import MyBookTutors from '../Pages/MyBookTutors';
 import ErrorPage from '../Pages/ErrorPage';
 import PrivateRoutes from './PrivateRoutes';
+import Dashboard from '../Layouts/Dashboard';
 
 const Router = createBrowserRouter([
   {
@@ -24,10 +25,7 @@ const Router = createBrowserRouter([
         path: "/",
         element: <Home></Home>
       },
-      {
-        path: "/add-tutorials",
-        element: <PrivateRoutes><AddTutorials></AddTutorials></PrivateRoutes>
-      },
+      
       {
         path: "/find-tutors/:category",
         element: <FindTutors></FindTutors>
@@ -35,10 +33,6 @@ const Router = createBrowserRouter([
       {
         path: "/find-tutors",
         element: <FindTutors></FindTutors>
-      },
-      {
-        path: "/my-tutorials",
-        element: <PrivateRoutes><MyTutorials></MyTutorials></PrivateRoutes>
       },
       {
         path: "/tutors/:id",
@@ -72,6 +66,20 @@ const Router = createBrowserRouter([
       },
     ],
   },
+  {
+    path:"/dashboard",
+    element:<Dashboard></Dashboard>,
+    children: [
+{
+        path: "add-tutorials",
+        element: <AddTutorials></AddTutorials>
+      },
+      {
+        path: "my-tutorials",
+        element: <MyTutorials></MyTutorials>
+      }
+    ]
+  }
 
 ]);
 

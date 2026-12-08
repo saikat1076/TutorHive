@@ -151,7 +151,14 @@ const Register = () => {
                   required 
                 />
               </div>
-              
+               <div className="form-control">
+                <select defaultValue="Medium" className="select select-md">
+  <option disabled={true}>Medium</option>
+  <option>Medium Apple</option>
+  <option>Medium Orange</option>
+  <option>Medium Tomato</option>
+</select>
+              </div>
               {/* Password Field */}
               <div className="form-control relative">
                 <label className="label">

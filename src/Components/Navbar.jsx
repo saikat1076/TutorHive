@@ -62,9 +62,7 @@ const Navbar = () => {
                     </button>
                     <ul tabIndex="0" className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
                         <NavLink className={({ isActive }) => `font-bold text-lg ${isActive ? "rounded-md btn bg-blue-600" : "rounded-md btn btn-outline"}`} to="/">Home</NavLink>
-                        <NavLink className={({ isActive }) => `font-bold text-lg ${isActive ? "rounded-md btn bg-blue-600" : "rounded-md btn btn-outline"}`} to="/add-tutorials">Add Tutorials</NavLink>
                         <NavLink className={({ isActive }) => `font-bold text-lg ${isActive ? "rounded-md btn bg-blue-600" : "rounded-md btn btn-outline"}`} to="/find-tutors">Find Tutors</NavLink>
-                        <NavLink className={({ isActive }) => `font-bold text-lg ${isActive ? "rounded-md btn bg-blue-600" : "rounded-md btn btn-outline"}`} to="/my-tutorials">My Tutorials</NavLink>
                         <NavLink className={({ isActive }) => `font-bold text-lg ${isActive ? "rounded-md btn bg-blue-600" : "rounded-md btn btn-outline"}`} to="/my-bookTutors">My BookTutors</NavLink>
                     </ul>
                 </div>
@@ -77,9 +75,7 @@ const Navbar = () => {
             <div className="navbar-center hidden lg:flex space-x-3">
                 <ul className="menu menu-horizontal px-1 space-x-3">
                     <NavLink className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "rounded-md btn btn-sm btn-outline"}`} to="/">Home</NavLink>
-                    <NavLink className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "rounded-md btn btn-sm btn-outline"}`} to="/add-tutorials">Add Tutorials</NavLink>
                     <NavLink className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "rounded-md btn btn-sm btn-outline"}`} to="/find-tutors">Find Tutors</NavLink>
-                    <NavLink className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "rounded-md btn btn-sm btn-outline"}`} to="/my-tutorials">My Tutorials</NavLink>
                     <NavLink className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "rounded-md btn btn-sm btn-outline"}`} to="/my-bookTutors">My BookTutors</NavLink>
                 </ul>
             </div>
@@ -105,9 +101,7 @@ const Navbar = () => {
                             </ul>
                         </div>
                         {/* Tooltip */}
-                        <div className="absolute right-2/3 transform -translate-x-1/2 mt-2 px-4 py-1 bg-gray-700 text-white text-sm rounded opacity-0 group-hover:opacity-100 transition-opacity">
-                            {user?.displayName || "User"}
-                        </div>
+                         <NavLink to='/dashboard' className={({ isActive }) => `font-bold text-sm ${isActive ? "rounded-md btn btn-sm bg-blue-600 text-white" : "btn btn-sm bg-blue-600 my-auto text-white text-sm ml-2"}`}>Dashboard</NavLink>
                         {/* Logout Button */}
                         <button onClick={logOut} className="btn btn-sm bg-blue-600 my-auto text-white text-sm ml-2">
                             Logout
