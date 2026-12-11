@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MdEmail, MdOutlineVerified } from "react-icons/md";
 import { FaGraduationCap, FaSearch } from "react-icons/fa";
 import { IoLanguageSharp } from "react-icons/io5";
+import Loading from "../Components/Loading";
 
 const API_URL = import.meta.env.VITE_TUTORS_API_URL;
 
@@ -97,8 +98,7 @@ const FindTutors = () => {
         {/* Loading */}
         {loading && (
           <div className="flex flex-col items-center justify-center py-16">
-            <span className="mb-4 h-10 w-10 animate-spin rounded-full border-4 border-blue-200 border-t-blue-600" />
-            <p className="text-gray-600">Loading tutors...</p>
+            <Loading></Loading>
           </div>
         )}
 

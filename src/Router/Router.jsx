@@ -14,6 +14,7 @@ import MyBookTutors from '../Pages/MyBookTutors';
 import ErrorPage from '../Pages/ErrorPage';
 import PrivateRoutes from './PrivateRoutes';
 import Dashboard from '../Layouts/Dashboard';
+import AiChat from '../Components/AiChat';
 
 const Router = createBrowserRouter([
   {
@@ -33,6 +34,10 @@ const Router = createBrowserRouter([
       {
         path: "/find-tutors",
         element: <FindTutors></FindTutors>
+      },
+      {
+        path: "/AiChat",
+        element: <AiChat></AiChat>
       },
       {
         path: "/tutors/:id",

@@ -76,7 +76,7 @@ const Footer = () => {
 
         {/* Bottom Footer Section */}
         <div className="border-t border-blue-600 pt-6 text-center">
-          <p className="text-sm">© 2024 TutorHive. All Rights Reserved. Powered by [Your Company].</p>
+          <p className="text-sm">© 2024 TutorHive. All Rights Reserved. Powered by Saikat&Moon.</p>
         </div>
       </div>
     </footer>
